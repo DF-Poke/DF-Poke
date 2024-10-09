@@ -6,3 +6,4 @@
 
 - [Github](https://github.com/DenFengLai/DF-Plugin)
 - [Gitee](https://gitee.com/DenFengLai/DF-Plugin)
+- [统计地址](https://yugan.love/stats)
