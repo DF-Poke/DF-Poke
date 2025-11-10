@@ -6,4 +6,8 @@
 
 - [Github](https://github.com/DenFengLai/DF-Plugin)
 - [Gitee](https://gitee.com/DenFengLai/DF-Plugin)
-- [统计地址](https://ciallo.ciallo.pro/stats)
+- [统计地址](https://ciallo.hxxn.cc/stats)
+
+## 免责声明
+
+图片来源于网络，不用于任何违法商业等活动，如侵犯了你的权益及时联系管理员及开发者删除。
